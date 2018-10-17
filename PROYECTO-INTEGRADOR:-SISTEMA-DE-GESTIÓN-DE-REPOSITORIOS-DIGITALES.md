@@ -22,10 +22,10 @@ El personal de la biblioteca de Ciencias Sociales de la Universidad de Colima ha
 
 ### CARACTERÍSTICAS BÁSICAS DEL SOFTWARE
 * Brindar servicios para gestión interna de los recursos digitales del Repositorio, como:
-    -Captura de ficha de registros (metadatos), con campos de: título, autores, URL, tema, tipo, etc.
-    -Operaciones CRUD típicas (alta, búsquedas, modificación y bajas)
-    -Categorización y clasificación de recursos. Descripción temática (keywords)
+    * * Captura de ficha de registros (metadatos), con campos de: título, autores, URL, tema, tipo, etc.
+    * * Operaciones CRUD típicas (alta, búsquedas, modificación y bajas)
+    * * Categorización y clasificación de recursos. Descripción temática (keywords)
 * Proporcionar una interfaz web para el usuario final, que permita:
-    -Página de índice de contenidos (Listado de repositorios digitales)
-    -Navegación por contenidos con opciones de búsqueda, filtrado y ordenación
-    -Acceso a los recursos: visualización y descarga. Exportación de metadatos (formato BibTex, etc)
+    * * Página de índice de contenidos (Listado de repositorios digitales)
+    * * Navegación por contenidos con opciones de búsqueda, filtrado y ordenación
+    * * Acceso a los recursos: visualización y descarga. Exportación de metadatos (formato BibTex, etc)
